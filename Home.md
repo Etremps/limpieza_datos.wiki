@@ -1,1 +1,3 @@
-Welcome to the limpieza_datos wiki!
+**Miembros:**
+* Adonis González Godoy
+* Eduardo Tremps Pallarés
